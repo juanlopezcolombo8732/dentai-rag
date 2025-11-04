@@ -1,0 +1,89 @@
+# Guía clínica sobre la Decoloración Dental (Tooth Discoloration)
+
+## Definición
+
+La decoloración dental es un cambio en la coloración natural de los dientes que puede deberse a múltiples causas, tanto intrínsecas como extrínsecas. Aunque muchas veces es de origen cosmético, puede ser indicio de patologías subyacentes o de alteraciones del desarrollo.
+
+## Clasificación
+
+### 1. Extrínseca
+Provocada por la acumulación de pigmentos sobre la superficie del esmalte.
+
+**Causas comunes**:
+- Consumo de café, té, vino tinto, bebidas cola.
+- Tabaquismo.
+- Enjuagues con clorhexidina.
+- Alimentos con colorantes artificiales.
+- Mala higiene bucal.
+
+**Características**:
+- Coloración marrón, negra o verdosa.
+- Superficial, puede eliminarse con profilaxis dental.
+
+### 2. Intrínseca
+El pigmento se deposita dentro de la estructura del esmalte o la dentina.
+
+**Causas comunes**:
+- Exposición a tetraciclinas durante la formación dental.
+- Fluorosis dental (por exceso de flúor).
+- Necrosis pulpar.
+- Traumatismos dentales.
+- Hipoplasia del esmalte o dentina.
+- Enfermedades hereditarias (porfiria, amelogénesis imperfecta, dentinogénesis imperfecta).
+
+**Características**:
+- Coloración amarilla, grisácea o marrón uniforme.
+- No se elimina con profilaxis convencional.
+
+### 3. Por la edad
+- Pérdida gradual de esmalte y engrosamiento de dentina.
+- Oscurecimiento natural de los dientes con el paso del tiempo.
+
+## Diagnóstico
+
+- Evaluación clínica con inspección directa.
+- Historia clínica (medicación, dieta, hábitos).
+- Radiografías para descartar necrosis o calcificaciones.
+- Pruebas de vitalidad pulpar en dientes con trauma.
+
+## Tratamientos
+
+### Extrínsecas
+- Limpieza dental profesional.
+- Profilaxis con bicarbonato o ultrasonido.
+- Reforzar la higiene bucal del paciente.
+
+### Intrínsecas
+- Blanqueamiento dental (peróxido de hidrógeno o carbamida).
+- Microabrasión (en hipoplasias leves).
+- Resinas compuestas o carillas cerámicas (en casos severos).
+- Endodoncia + blanqueamiento interno si hay necrosis.
+
+## Prevención
+
+- Cepillado adecuado con pasta fluorada.
+- Evitar alimentos y bebidas pigmentantes.
+- No fumar.
+- Controlar el uso de medicamentos como antibióticos en niños.
+- Supervisar la ingesta de flúor en zonas con agua fluorada.
+
+## Consideraciones estéticas
+
+- La percepción del color dental varía entre pacientes.
+- Es importante establecer expectativas realistas antes de realizar blanqueamientos.
+- Las restauraciones (resinas o coronas) no se blanquean, pueden necesitar recambio.
+
+## Relevancia en salud general
+
+- Si bien muchas veces es un problema estético, la decoloración puede alertar sobre enfermedades sistémicas o traumas previos.
+- Su estudio debe incluir anamnesis completa y evaluación radiográfica.
+- Algunos signos pueden reflejar exposición temprana a toxinas, deficiencias nutricionales o enfermedades sistémicas crónicas.
+
+## Bibliografía
+
+- Joiner, A. (2006). The bleaching of teeth: A review of the literature. *Journal of Dentistry*, 34(7), 412–419.
+- Watts, A., & Addy, M. (2001). Tooth discolouration and staining: a review of the literature. *British Dental Journal*, 190(6), 309–316.
+- American Dental Association. (2022). Whitening: Know Your Options. https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/tooth-whitening
+- Carranza FA, Newman MG, Takei H. *Clinical Periodontology*, 13th Ed. Elsevier, 2019.
+- Djemal S, Albadri S. (2016). Tooth discoloration in children: a comprehensive approach. *Dental Update*, 43(10), 912–918.
+

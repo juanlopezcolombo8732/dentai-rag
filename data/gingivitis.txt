@@ -1,0 +1,90 @@
+# Guía integral de la Gingivitis
+
+## Definición
+
+La gingivitis es la forma más común y temprana de enfermedad periodontal. Se caracteriza por la inflamación y el sangrado de las encías sin pérdida de inserción clínica ni destrucción ósea irreversible. Es una condición reversible si se trata adecuadamente y es el primer signo de alarma de problemas periodontales más graves.
+
+## Causas principales
+
+- Acumulación de placa bacteriana supragingival por higiene oral inadecuada.
+- Factores hormonales (embarazo, pubertad, ciclo menstrual, anticonceptivos).
+- Enfermedades sistémicas como la diabetes no controlada.
+- Tabaquismo activo y pasivo.
+- Uso de ciertos fármacos que inducen hiperplasia gingival (nifedipina, fenitoína, ciclosporina).
+- Deficiencias nutricionales (vitamina C).
+- Estrés y cambios en la respuesta inmune.
+
+## Síntomas y signos clínicos
+
+- Encías rojas, inflamadas o edematosas.
+- Sangrado al cepillarse o al sondaje.
+- Sensibilidad gingival leve.
+- Halitosis persistente.
+- Cambios en la textura (encías menos firmes).
+
+La ausencia de dolor intenso no implica ausencia de enfermedad.
+
+## Niveles de severidad
+
+### Gingivitis leve
+- Sangrado ocasional al cepillado.
+- Inflamación marginal sutil.
+- Sin pérdida ósea ni de inserción clínica.
+
+### Gingivitis moderada
+- Sangrado frecuente al cepillado y al sondaje.
+- Inflamación más evidente.
+- Puede haber pseudobolsas de 3-4 mm sin pérdida estructural.
+
+### Gingivitis severa
+- Sangrado espontáneo, inflamación marcada y dolor.
+- Encías muy edematosas, enrojecidas, con hiperplasia posible.
+- Mayor riesgo de progresar a periodontitis si no se trata.
+
+## Diagnóstico clínico
+
+- Evaluación visual y sondaje periodontal.
+- Índices de placa y sangrado (Índice Gingival de Löe y Silness).
+- Radiografías si se sospecha pérdida ósea.
+- Historia clínica completa para factores sistémicos.
+
+## Tratamiento y recomendaciones según severidad
+
+### Medidas generales
+- Educación al paciente sobre técnica de cepillado y uso de hilo dental.
+- Cepillado con pasta fluorada mínimo 2 veces al día (idealmente después de cada comida).
+- Uso diario de hilo dental o cepillos interdentales.
+
+### Intervención profesional
+- Limpieza dental profesional para eliminar placa y cálculo supragingival.
+- Pulido coronario para alisar superficies.
+- Revisar restauraciones defectuosas.
+
+### Enjuagues antimicrobianos (uso limitado y supervisado)
+- Clorhexidina 0.12% por 1-2 semanas en casos moderados a severos.
+- Colutorios con aceites esenciales como complemento en gingivitis leve.
+
+### Control de factores de riesgo
+- Control glicémico en diabéticos.
+- Abandono del tabaco.
+- Dieta equilibrada rica en micronutrientes.
+
+### Seguimiento
+- Reevaluación cada 3-6 meses para monitorear índices de placa y sangrado.
+- Ajustar la frecuencia de limpiezas profesionales según riesgo individual.
+
+## Riesgos si no se trata
+
+- Evolución a periodontitis con destrucción irreversible de soporte dentario.
+- Posible asociación con enfermedades cardiovasculares, diabetes y complicaciones en el embarazo.
+- Impacto negativo en la calidad de vida y en la salud general.
+
+## Bibliografía
+
+- Guía de Práctica Clínica para Enfermedades Periodontales. Ministerio de Salud de Colombia, 2021.
+- American Academy of Periodontology. Classification of Periodontal Diseases. J Periodontol. 2018.
+- FDI World Dental Federation. White Paper on Prevention and Management of Periodontal Diseases. 2018.
+- Mayo Clinic – Gingivitis. https://www.mayoclinic.org/diseases-conditions/gingivitis/
+- MSD Manual – Gingivitis. https://www.msdmanuals.com/professional/dental-disorders/tooth-disorders/gingivitis
+- Taylor GW. Bidirectional interrelationships between diabetes and periodontal diseases. Ann Periodontol. 2001.
+- Yamashita Y. et al. The oral microbiome and health. Curr Opin Microbiol. 2021.

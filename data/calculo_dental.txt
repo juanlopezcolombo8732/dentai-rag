@@ -1,0 +1,80 @@
+# Guía integral sobre el Cálculo Dental (Sarro)
+
+## Definición
+
+El cálculo dental, también conocido como sarro, es una masa dura, calcificada, de color amarillento o marrón, que se forma por la mineralización de la placa bacteriana no removida. Se adhiere fuertemente a las superficies dentales, tanto supragingivales como subgingivales, y es un factor clave en el desarrollo de gingivitis y periodontitis.
+
+## Formación del cálculo
+
+1. **Acumulación de placa bacteriana**: La placa es una biopelícula pegajosa compuesta por bacterias, restos de alimentos y saliva.
+2. **Mineralización**: Si no se elimina, esta placa comienza a calcificarse por la acción de sales de calcio y fosfato presentes en la saliva o en el fluido crevicular gingival.
+3. **Endurecimiento**: En un plazo de 24 a 72 horas, puede comenzar el proceso de endurecimiento, dando lugar a una estructura rígida difícil de remover con cepillado convencional.
+
+## Tipos de cálculo
+
+### Cálculo supragingival
+- Se forma por encima del margen gingival.
+- Es visible a simple vista.
+- Generalmente tiene un color amarillento o blanco tiza.
+- Comúnmente se encuentra en la cara lingual de los incisivos inferiores y en las superficies vestibulares de los molares superiores (zonas con alta secreción salival).
+
+### Cálculo subgingival
+- Se forma por debajo del margen gingival, en la bolsa periodontal.
+- No es visible sin instrumentos clínicos.
+- Tiene un color más oscuro (marrón o negro) por la incorporación de sangre y productos bacterianos.
+- Está asociado con inflamación gingival persistente y periodontitis.
+
+## Factores que favorecen su formación
+
+- Mala higiene oral.
+- Dietas ricas en carbohidratos fermentables y azúcares.
+- Bajo flujo salival (xerostomía).
+- Alineación dental defectuosa que dificulta la higiene.
+- Tabaquismo.
+- Edad avanzada.
+- Aparatos de ortodoncia o prótesis mal ajustadas.
+
+## Implicancias clínicas
+
+- El cálculo no es patógeno en sí mismo, pero actúa como un **nicho bacteriano crónico**, reteniendo más placa y perpetuando la inflamación.
+- Es un irritante mecánico que favorece la ulceración del epitelio de unión.
+- Complica la higiene oral del paciente y reduce la eficacia del cepillado.
+- Puede provocar mal aliento (halitosis), sangrado y recesión gingival.
+- Su presencia está correlacionada con **mayor pérdida de inserción clínica** y pérdida ósea en pacientes con periodontitis.
+
+## Diagnóstico
+
+- Examen clínico con sonda periodontal y espejo.
+- Radiografías dentales para visualizar cálculo subgingival.
+- Tinción con reveladores de placa en niños y pacientes con pobre higiene.
+- Clasificación por localización, cantidad, textura y color.
+
+## Tratamiento
+
+- **Eliminación profesional obligatoria**: el cálculo **no puede eliminarse con cepillado** o enjuagues.
+- **Profilaxis profesional**:
+  - Limpieza supragingival con instrumentos ultrasónicos y curetas.
+  - Pulido de superficies dentales para evitar nueva adhesión.
+- **Raspado y alisado radicular**:
+  - En casos de cálculo subgingival profundo.
+  - Requiere anestesia local y sesiones por cuadrante.
+- Educación al paciente sobre higiene bucal efectiva.
+
+## Prevención
+
+- Cepillado dental 2-3 veces por día con técnica adecuada.
+- Uso diario de hilo dental o cepillos interproximales.
+- Enjuagues con antisépticos (clorhexidina o aceites esenciales).
+- Dieta balanceada y evitar snacks frecuentes.
+- Control dental cada 6 meses (o más frecuente si hay antecedentes de enfermedad periodontal).
+
+## Bibliografía
+
+- American Academy of Periodontology. Comprehensive Periodontal Therapy. J Periodontol. 2011.
+- Guía de Práctica Clínica sobre Cálculo Dental. Ministerio de Salud de Chile. 2020.
+- Newman MG, Takei H, Klokkevold PR, Carranza FA. *Carranza's Clinical Periodontology*, 13th ed. Elsevier, 2019.
+- Löe H. The gingival index, the plaque index and the retention index systems. J Periodontol. 1967.
+- Mayo Clinic – Tartar. https://www.mayoclinic.org/diseases-conditions/tartar
+- FDI World Dental Federation – Prevention and Management of Calculus Formation.
+- Darout IA. Influence of oral hygiene habits on the formation of supragingival calculus. J Oral Hyg Health. 2014.
+

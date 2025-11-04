@@ -1,0 +1,107 @@
+# Evaluación de factores de riesgo y condiciones autorreportadas – Formulario Clínico
+
+## Introducción
+
+El análisis de los hábitos de higiene bucal, antecedentes médicos y síntomas autorreportados permite comprender el riesgo individual de un paciente para desarrollar enfermedades periodontales como la gingivitis o la periodontitis, así como otras condiciones como halitosis, caries o úlceras orales. Este documento resume las implicancias clínicas de cada campo del formulario y cómo se relacionan con la salud bucal.
+
+---
+
+## Edad
+
+La edad del paciente es un factor importante, ya que las enfermedades periodontales se acumulan con el tiempo. Sin embargo, incluso en adultos jóvenes (como 30-40 años), la gingivitis puede ser frecuente si hay factores de riesgo presentes.
+
+- **Adultos jóvenes (20-40 años)**: aumento de casos de gingivitis por estilo de vida, tabaquismo, estrés y mala higiene.
+- **Adultos mayores (>40)**: mayor riesgo de periodontitis, pérdida ósea, enfermedades sistémicas asociadas.
+
+> 📚 *Fuente: Albandar, J.M. (2002). Epidemiology and risk factors of periodontal diseases. *Dental Clinics of North America*, 49(3), 517-532.
+
+---
+
+## Sexo
+
+Algunos estudios reportan una mayor prevalencia de enfermedades periodontales en hombres, atribuida en parte a menor frecuencia de higiene bucal y menor asistencia al odontólogo, aunque las diferencias hormonales en mujeres también influyen (por ejemplo, en el embarazo o menopausia).
+
+> 📚 *Fuente: Shiau HJ, Reynolds MA. (2010). Sex differences in destructive periodontal disease: exploring the biologic basis. *J Periodontol*, 81(11), 1505–1517.
+
+---
+
+## Cepillado diario (`brushing_per_day`)
+
+La frecuencia del cepillado dental es uno de los principales determinantes de la salud gingival. La recomendación estándar es:
+
+- **Al menos 2 veces al día** con pasta dental fluorada.
+- Cepillarse menos de 2 veces aumenta significativamente el riesgo de acumulación de placa y desarrollo de gingivitis.
+
+**Consejo clínico**: mejorar la técnica de cepillado, asegurarse de llegar a las zonas posteriores, y complementar con hilo dental.
+
+> 📚 *Fuente: Chapple, I.L.C., et al. (2015). Primary prevention of periodontitis: managing gingivitis. *Journal of Clinical Periodontology*, 42(Suppl 16), S71–S76.
+
+---
+
+## Uso de hilo dental (`floss_per_week`)
+
+El hilo dental permite remover placa interproximal, que no se alcanza con el cepillo.
+
+- **<3 veces por semana**: riesgo elevado de placa interproximal → gingivitis, caries proximales.
+- **≥5 veces por semana**: se asocia a mejores niveles de salud periodontal.
+
+**Consejo clínico**: incluir el uso diario de hilo dental como parte del hábito nocturno.
+
+> 📚 *Fuente: Hujoel P, Cunha-Cruz J, et al. (2006). Flossing and the prevention of dental caries: a systematic review. *J Dent Res*, 85(4):298–305.
+
+---
+
+## Sangrado de encías (`gum_bleeding`)
+
+Uno de los signos clínicos más importantes para detectar gingivitis.
+
+- **Frecuente u ocasional**: casi siempre indica inflamación gingival activa.
+- El sangrado al cepillar es el síntoma subjetivo más común, pero también puede estar presente espontáneamente en casos más graves.
+
+**Alerta clínica**: el sangrado persistente requiere atención profesional y mejora en la higiene.
+
+> 📚 *Fuente: Lang, N.P., et al. (2009). Bleeding on probing: what does it mean? *J Clin Periodontol*, 36(9), 740–745.
+
+---
+
+## Halitosis (`halitosis`)
+
+La halitosis o mal aliento puede estar causada por acumulación bacteriana en lengua y encías, pero también puede reflejar enfermedades periodontales, caries profundas o infecciones.
+
+- **Moderada o severa**: justifica examen profesional y descartar causas periodontales.
+- Asociada frecuentemente a baja frecuencia de higiene, sangrado y placa.
+
+> 📚 *Fuente: Porter, S.R., & Scully, C. (2006). Oral malodour (halitosis). *BMJ*, 333(7569), 632–635.
+
+---
+
+## Diabetes
+
+La diabetes mellitus es un factor de riesgo reconocido para enfermedad periodontal, debido a alteraciones inmunológicas y microvasculares.
+
+- **Diabéticos mal controlados** tienen hasta 3 veces más riesgo de periodontitis.
+- La inflamación periodontal puede también dificultar el control glucémico.
+
+> 📚 *Fuente: Taylor, G.W. (2001). Bidirectional interrelationships between diabetes and periodontal diseases. *Journal of Periodontology*, 72(6), 105–116.
+
+---
+
+## Presencia de úlceras orales
+
+Las úlceras recurrentes pueden ser signo de:
+
+- Inmunosupresión (HIV, estrés).
+- Deficiencias nutricionales (hierro, B12, folato).
+- Enfermedades gastrointestinales (Crohn, celiaquía).
+- Traumatismos por cepillado o prótesis.
+
+**Evaluación clínica**: duración, localización, dolor, frecuencia.
+
+> 📚 *Fuente: Scully C. (2006). Clinical practice: aphthous ulceration. *New England Journal of Medicine*, 355(2), 165–172.
+
+---
+
+## Conclusión
+
+La información ingresada por el paciente en este formulario debe ser evaluada en conjunto con los resultados de los modelos de diagnóstico basados en imágenes y otras fuentes, para brindar un asesoramiento personalizado y recomendaciones clínicas basadas en evidencia. Un sistema inteligente de apoyo al diagnóstico (como tu aplicación) puede detectar combinaciones de factores de riesgo y alertar sobre condiciones emergentes antes de que se manifiesten clínicamente.
+
